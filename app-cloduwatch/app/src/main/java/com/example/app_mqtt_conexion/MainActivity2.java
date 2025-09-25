@@ -1,9 +1,11 @@
 package com.example.app_mqtt_conexion;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatActivity;
 
-/*
+import android.os.Build;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -16,38 +18,6 @@ import org.eclipse.paho.client.mqttv3.MqttClient;
 import org.eclipse.paho.client.mqttv3.MqttConnectOptions;
 import org.eclipse.paho.client.mqttv3.MqttException;
 import org.eclipse.paho.client.mqttv3.MqttMessage;
-
-public class MainActivity2 extends AppCompatActivity {
-
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main2);
-    }
-}
-*/
-
-
-//////////////////////////////////////////////////////////////////////////////////////
-
-
-import androidx.appcompat.app.AppCompatActivity;
-
-import android.os.Build;
-import android.os.Bundle;
-        import android.view.View;
-        import android.widget.TextView;
-        import android.widget.Toast;
-
-        import org.eclipse.paho.android.service.MqttAndroidClient;
-        import org.eclipse.paho.client.mqttv3.IMqttActionListener;
-        import org.eclipse.paho.client.mqttv3.IMqttDeliveryToken;
-        import org.eclipse.paho.client.mqttv3.IMqttToken;
-        import org.eclipse.paho.client.mqttv3.MqttCallback;
-        import org.eclipse.paho.client.mqttv3.MqttClient;
-        import org.eclipse.paho.client.mqttv3.MqttConnectOptions;
-        import org.eclipse.paho.client.mqttv3.MqttException;
-        import org.eclipse.paho.client.mqttv3.MqttMessage;
 
 public class MainActivity2 extends AppCompatActivity {
     static String MQTTHOST = "tcp://mudviper133.cloud.shiftr.io"; //el broker
